@@ -17,3 +17,11 @@ jobs:
       
       - name: Displays another message
         run: echo "another message"
+
+      - name: Checkout
+        uses: actions/checkout@v6.1.0
+
+      - name: Lists the file of the repo
+        run: |
+          echo "The repo ${{ github.repository }} contains the following files:"
+          tree
