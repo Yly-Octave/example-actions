@@ -1,0 +1,13 @@
+name: hello world
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Displays hellow world message
+        run: echo "hello world"
+      
+      - name: Displays another message
+        run: echo "another message"
